@@ -1,0 +1,106 @@
+{
+  "loja": "TechParts GPU Store",
+  "atualizado_em": "2026-07-03",
+  "placas": [
+    {
+      "id": 1,
+      "modelo": "GeForce RTX 4060",
+      "chip": "NVIDIA",
+      "marca": "ASUS Dual",
+      "memoria_gb": 8,
+      "tipo_memoria": "GDDR6",
+      "preco": 2199.90,
+      "estoque": 15
+    },
+    {
+      "id": 2,
+      "modelo": "GeForce RTX 4070 Super",
+      "chip": "NVIDIA",
+      "marca": "MSI Ventus",
+      "memoria_gb": 12,
+      "tipo_memoria": "GDDR6X",
+      "preco": 4499.00,
+      "estoque": 8
+    },
+    {
+      "id": 3,
+      "modelo": "GeForce RTX 4090",
+      "chip": "NVIDIA",
+      "marca": "Gigabyte Gaming OC",
+      "memoria_gb": 24,
+      "tipo_memoria": "GDDR6X",
+      "preco": 12999.00,
+      "estoque": 2
+    },
+    {
+      "id": 4,
+      "modelo": "GeForce RTX 5070",
+      "chip": "NVIDIA",
+      "marca": "Zotac Twin Edge",
+      "memoria_gb": 12,
+      "tipo_memoria": "GDDR7",
+      "preco": 5299.00,
+      "estoque": 6
+    },
+    {
+      "id": 5,
+      "modelo": "Radeon RX 7600",
+      "chip": "AMD",
+      "marca": "Sapphire Pulse",
+      "memoria_gb": 8,
+      "tipo_memoria": "GDDR6",
+      "preco": 1899.90,
+      "estoque": 20
+    },
+    {
+      "id": 6,
+      "modelo": "Radeon RX 7800 XT",
+      "chip": "AMD",
+      "marca": "PowerColor Hellhound",
+      "memoria_gb": 16,
+      "tipo_memoria": "GDDR6",
+      "preco": 3799.00,
+      "estoque": 10
+    },
+    {
+      "id": 7,
+      "modelo": "Radeon RX 7900 XTX",
+      "chip": "AMD",
+      "marca": "XFX Merc 310",
+      "memoria_gb": 24,
+      "tipo_memoria": "GDDR6",
+      "preco": 7499.00,
+      "estoque": 4
+    },
+    {
+      "id": 8,
+      "modelo": "Arc B580",
+      "chip": "Intel",
+      "marca": "Intel Limited Edition",
+      "memoria_gb": 12,
+      "tipo_memoria": "GDDR6",
+      "preco": 2399.00,
+      "estoque": 12
+    },
+    {
+      "id": 9,
+      "modelo": "Arc A750",
+      "chip": "Intel",
+      "marca": "ASRock Challenger",
+      "memoria_gb": 8,
+      "tipo_memoria": "GDDR6",
+      "preco": 1599.90,
+      "estoque": 0
+    },
+    {
+      "id": 10,
+      "modelo": "GeForce GTX 1660 Super",
+      "chip": "NVIDIA",
+      "marca": "Galax 1-Click OC",
+      "memoria_gb": 6,
+      "tipo_memoria": "GDDR6",
+      "preco": 1299.90,
+      "estoque": 5
+    }
+  ]
+}
